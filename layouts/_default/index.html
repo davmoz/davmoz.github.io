@@ -15,7 +15,7 @@
         {{- .Title | markdownify }}
       </h3>
       <div class="archive-meta">
-        {{- partial "post_meta.html" . -}} &middot; {{ .Summary | plainify | truncate 120 }}
+        {{- partial "post_meta.html" . }}&nbsp;·&nbsp;{{ .Summary | plainify | truncate 120 }}
       </div>
       <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
     </div>

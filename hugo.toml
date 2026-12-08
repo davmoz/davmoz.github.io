@@ -2,16 +2,31 @@ baseURL = 'https://davmoz.github.io/'
 languageCode = 'en-us'
 title = 'davmoz'
 theme = 'PaperMod'
+enableRobotsTXT = true
+# Internal review sidecars (real names, source maps) must never be built, whatever the bundle type.
+ignoreFiles = ['(^|/)REVIEW\.md$']
+
+# Only tags are used; this drops the empty /categories/ page from the site and sitemap.
+[taxonomies]
+  tag = 'tags'
+
+# About adds itself to this menu from its own front matter (weight 30).
+[[menu.main]]
+  identifier = 'tags'
+  name = 'Tags'
+  pageRef = '/tags'
+  weight = 20
 
 [params]
-  description = 'Personal tech blog'
+  description = 'Firmware, gateways and device integration for batteries, inverters and meters, written down with the numbers.'
+  ShowToc = true
+  TocOpen = false
   ShowReadingTime = true
   ShowShareButtons = false
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
   defaultTheme = 'auto'
-  math = true
 
   author = 'davmoz'
 

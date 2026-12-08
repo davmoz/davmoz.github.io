@@ -1,3 +1,6 @@
 public/
 resources/_gen/
 .hugo_build.lock
+
+# Internal review notes for drafts (source maps, real names). Never publish.
+content/posts/**/REVIEW.md
