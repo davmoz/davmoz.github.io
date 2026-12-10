@@ -1,6 +1,6 @@
 ---
 title: "Hard Real-Time on a Raspberry Pi: What Kept Our 20 ms Loop on Time"
-date: 2026-12-08
+date: 2026-10-12
 draft: false
 tags: ["real-time", "rust", "linux", "embedded", "energy"]
 summary: "Blixt's battery control loop runs every 20 ms at SCHED_FIFO on one core of a Raspberry Pi compute module. One day of measurements on a Pi 4B found no problem a PREEMPT_RT kernel would fix. The real work came later: keeping our own threads, file I/O and memory away from that core."

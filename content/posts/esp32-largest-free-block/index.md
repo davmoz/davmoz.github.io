@@ -1,6 +1,6 @@
 ---
 title: "The Number That Matters Is the Largest Free Block"
-date: 2026-12-08
+date: 2026-10-22
 draft: false
 tags: ["esp32", "embedded", "memory"]
 summary: "An ESP32-C3 gateway with 70 KB free could not allocate 16 KB in one piece. How heap fragmentation showed up in the Zap, how a chaos firmware and later a hardware test bench found its causes, and why the fixes were about order and timing more than size."

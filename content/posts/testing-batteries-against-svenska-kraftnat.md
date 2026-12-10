@@ -1,6 +1,6 @@
 ---
 title: "Measured, Not Assumed: Testing a Battery Against Sweden's Grid Markets"
-date: 2026-06-17T01:00:00+02:00
+date: 2026-05-22T01:00:00+02:00
 draft: false
 tags: ["energy", "grid", "ancillary-services", "batteries", "frequency-regulation", "svenska-kraftnät"]
 summary: "Before a battery can earn money balancing the power grid, it has to prove — with measured data — that it meets the operator's technical requirements, down to the millisecond and the kilowatt-hour. Here's how we built Blixt to test that automatically, and what 'passing' actually means for each market."

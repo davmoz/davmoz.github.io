@@ -1,6 +1,6 @@
 ---
 title: "OTA on a Device With Almost No Free Memory"
-date: 2026-12-08
+date: 2026-10-25
 draft: false
 tags: ["esp32", "ota", "embedded"]
 summary: "Updating an ESP32-C3 gateway that has 70–100 KB of free heap and a weak Wi-Fi link: a first-boot crash, a check that never ran, ESP32-S3 Zaps that never updated, and a resume path that wrote the wrong bytes into the image. What failed, why, and what the update path looks like now."

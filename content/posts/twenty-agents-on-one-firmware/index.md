@@ -1,6 +1,6 @@
 ---
 title: "Twenty Agents, One Firmware: What a Day of Parallel AI Fixes Actually Shipped"
-date: 2026-12-08
+date: 2026-10-31
 draft: false
 tags: ["ai-agents", "esp32", "firmware"]
 summary: "In one day in January, AI agents filed 114 bug issues against our ESP32 firmware and closed every one of them. None of the fix commits they cited is on main today. In October, 25 agent-written documentation PRs merged in one day, each behind a build gate. What made the difference was where the work had to land, not how many agents did it."

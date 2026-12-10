@@ -1,6 +1,6 @@
 ---
 title: "Modbus in the Field: Nine Failures and the Fix Each Needed"
-date: 2026-12-08
+date: 2026-11-13
 draft: false
 tags: ["modbus", "inverters", "debugging", "firmware"]
 summary: "A frozen battery SoC caused by a reply meant for an earlier request, registers numbered from 1 in the manual and from 0 on the wire, a read that ran past the end of a SunSpec map, -4.29e9 W from a 'value unavailable' marker, and an RS-485 link that went silent for reasons no firmware could see. A field guide: symptom, cause, fix, evidence."

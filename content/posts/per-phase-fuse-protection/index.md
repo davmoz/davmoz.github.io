@@ -1,6 +1,6 @@
 ---
 title: "Per-Phase Fuse Protection for a Battery That Takes Orders"
-date: 2026-12-08
+date: 2026-11-13
 draft: false
 tags: ["energy", "batteries", "control-systems", "rust", "grid"]
 summary: "A battery that follows an aggregator's setpoints shares the site's main fuse with a building it cannot see. How Blixt's control loop turns per-phase meter readings into a legal power range, why the range has to be built on the battery power the meter actually saw, and the one case where it overrides the request to save the fuse."

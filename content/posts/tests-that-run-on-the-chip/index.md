@@ -1,6 +1,6 @@
 ---
 title: "Tests That Run on the Chip"
-date: 2026-12-08
+date: 2026-12-03
 draft: false
 tags: ["esp32", "testing", "embedded"]
 summary: "How the Zap's firmware is tested against real hardware: a pytest suite that drives a live ESP32 over its REST API and detects crashes by uptime, a second Zap flashed to play the meters, a five-board rig, and a memory gate for pull requests. Plus the bugs it caught that no unit test would have."

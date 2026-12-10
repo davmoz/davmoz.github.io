@@ -1,6 +1,6 @@
 ---
 title: "Signing Everything a Gateway Runs: Firmware for the Zap, Lua Drivers for Blixt"
-date: 2026-12-08
+date: 2026-12-02
 draft: false
 tags: ["security", "esp32", "ota", "firmware", "lua"]
 summary: "Until December 2026 a Zap installed any image it was pointed at, and a Blixt gateway ran any Lua driver the registry served. How both now check a signature before they run new code, how a fleet already in the field moved to signed images with no way back to unsigned ones, and how driver checks went from warn to enforce."

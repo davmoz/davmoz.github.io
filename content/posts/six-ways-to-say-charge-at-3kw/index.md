@@ -1,6 +1,6 @@
 ---
 title: "Six Ways to Say \"Charge at 3 kW\""
-date: 2026-12-08
+date: 2026-10-19
 draft: false
 tags: ["modbus", "mqtt", "batteries", "inverters", "control-systems", "firmware"]
 summary: "One cloud command, +3000 W, becomes a mode bit field on Solis, a hex opcode on Sungrow, a per-mille of rating on Deye, a negative int32 plus a heartbeat on Pixii, a percentage of current on Ferroamp V2X and a sign flip on Ambibox. A brand-by-brand comparison, and the session, SoC-window, write-function and ack rules it took to make them behave the same."

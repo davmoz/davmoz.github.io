@@ -1,6 +1,6 @@
 ---
 title: "When Two Meters Disagree: Building One Grid Meter From P1 and a CT Meter"
-date: 2026-12-08
+date: 2026-11-13
 draft: false
 tags: ["metering", "modbus", "energy", "debugging"]
 summary: "At two battery sites the CT meter's total read about 0 kW while the utility's P1 meter said 17 and 36 kW. This is how Blixt fuses the two into one Modbus meter that never serves a stale value, and how per-phase angles against the P1 meter found two wiring errors and a 0.89 gain error caused by thin cable."

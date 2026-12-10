@@ -1,6 +1,6 @@
 ---
 title: "Null, Never Zero: Unknown Values in a Battery Control Stack"
-date: 2026-12-08
+date: 2026-10-12
 draft: false
 tags: ["energy", "data-quality", "rust", "modbus", "embedded", "control-systems"]
 summary: "A value that was not measured, is too old, or is out of range is unknown. Across our gateway, firmware and cloud we had turned such values into 0 W, 50 Hz, 0 % SoC and 0 Hz, and each one misled a controller or a grid test. This post lists where the fake zeros came from and what replaced them."

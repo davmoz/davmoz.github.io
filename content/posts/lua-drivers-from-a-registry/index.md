@@ -1,6 +1,6 @@
 ---
 title: "Device Drivers as Data: Lua Scripts Served From a Registry"
-date: 2026-12-08
+date: 2026-11-20
 draft: false
 tags: ["drivers", "lua", "modbus", "embedded", "energy"]
 summary: "Blixt gateways no longer ship device drivers in firmware. Each device names an exact driver version, and the gateway fetches that Lua script from a registry, checks it and runs it in a sandbox. This post covers the contract a driver implements, what the host does for it, and the rules that keep the registry the only source."
